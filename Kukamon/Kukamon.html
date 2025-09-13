@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+
+    <title>Kukamon</title>
+    <style>
+        
+    </style>
+</head>
+<body> 
+    <section id="seleccionar-kuka">
+        <h1 class="titulo">Kukamon</h1>
+
+        <h2 class="subtitulo">Elige tu kuka:</h2>
+
+        <div id='contenedorTarjetas' class="tarjetas">
+            
+        </div>
+
+        <button id="boton-kukas">Seleccionar</button>
+    </section>
+
+    <section id="ver-mapa">
+        <h2 class="subtitulo">Recorre el mapa con tu Kukamon</h2>
+        <canvas id="mapa"></canvas>
+        <button onmouseup="detenerMovimiento()" onmousedown="moverArriba()">Arriba</button>
+        <div>
+            <button onmouseup="detenerMovimiento()" onmousedown="moverIzquierda()">Izquierda</button>
+            <button onmouseup="detenerMovimiento()" onmousedown="moverAbajo()">Abajo</button>
+            <button onmouseup="detenerMovimiento()" onmousedown="moverDerecha()">Derecha</button>
+        </div>
+
+    </section>
+
+    <section id="seleccionar-ataque">
+        <h1 class="titulo">Kukamon</h1>
+
+        <h2 class="subtitulo">Elige tu ataque:</h2>
+
+        <div id="contenedorAtaques" class="tarjetas-ataques">
+
+        </div>
+
+    <div id="mensajes">
+            <p id="resultado">Puñetas si no ganas.</p>
+            
+            <section id="reiniciar">
+            <button id="boton-reiniciar">Reiniciar</button>
+        </section>
+    </div>
+             
+    <div class="guerra">
+        <div class="guerra-jugador">
+            <p id="vidas-jugador">0</p>
+            <p id="kuka-jugador"></p>
+            <div id="ataques-del-jugador"></div>
+        </div>
+        <div class="guerra-enemigo">
+            <p id="vidas-enemigo">0</p>
+            <p id="kuka-enemigo"></p>
+            <div id="ataques-del-enemigo"></div>
+        </div>
+        </div>
+    </section>
+    <script src="./Js/kukamon.js"></script>
+</body>
+</html>

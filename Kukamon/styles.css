@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light+Two&display=swap');
+
+body {
+  font-family: "Shadows Into Light Two", cursive;
+  font-weight: 400;
+  font-style: normal;
+  background-color: #0D1164;
+
+}
+
+
+#seleccionar-kuka {
+    display: flex;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center
+}
+
+.titulo {
+    color:white;
+    font-size: 40px;
+} 
+
+.subtitulo{
+    color:white;
+    font-size: 35px;
+
+}
+
+.tarjetas, .tarjetas-ataques {
+    display: flex;
+    gap: 25px;
+}
+
+.tarjeta-de-kukamon {
+    width: 180px;
+    height: 100px;
+    background:#500955; 
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.tarjeta-de-kukamon img {
+    width: 85px;
+}
+
+#boton-kukas {
+    width: 180px;
+    height: 40px;
+    border-radius: 15px;
+    background: transparent;
+    border: 3px solid white;
+    color: white;
+    font-family: "Shadows Into Light Two", cursive;
+    margin: 30px;
+}
+
+input {
+    display: none;
+}
+
+input:checked + label {
+    background-color:crimson;
+}
+
+#seleccionar-ataque {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.vergazo {
+    background-color: #500955;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    border-color: transparent;
+    width: 100px;
+    color: white;
+    font-family: "Shadows Into Light Two", cursive;
+
+}
+
+.boton-de-ataque {
+    background-color: #500955;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 50%;
+    border: none;
+    width: 90px;
+    height: 80px;
+    color: white;
+    font-family: "Shadows Into Light Two", cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+#mensajes {
+    width: 215px;
+    background: aqua;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+#boton-reiniciar {
+    border: none;
+    color:#0D1164;
+    font-family: "Shadows Into Light Two", cursive;
+
+}
+
+.guerra {
+    display: grid;
+    grid-template-columns: 100px 100px;
+}
+
+.guerra-jugador, .guerra-enemigo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#ver-mapa {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#ver-mapa button {
+    width: 80px;
+    height: 40px;
+    border-radius: 15px;
+    background: transparent;
+    border: 3px solid white;
+    color: white;
+    font-family: "Shadows Into Light Two", cursive;
+    margin: 10px 0;
+}
+
+@media (max-width: 360px) {
+    .tarjetas, .tarjetas-ataques{
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 560px) {
+    #ver-mapa div{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+}
+
+.guerra-jugador p, .guerra-enemigo p {
+    color: white;
+}
